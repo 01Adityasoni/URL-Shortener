@@ -1,5 +1,3 @@
-import {usersTable} from './user.model.js';
+export {usersTable} from './user.model.js';
+export {urlsTable} from './url.model.js';
 
-export const models = {
-    users: usersTable,
-};  
